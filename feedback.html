@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Feedback | Harmony's Liquor Box</title>
+  <meta name="description" content="Help Harmony's Liquor Box improve our store, website, and Facebook page with a quick, optional feedback form.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .feedback-intro { max-width: 760px; margin: 0 auto 1.75rem; text-align: center; color: var(--text-muted); }
+    .feedback-panel { max-width: 800px; margin: 0 auto; padding: clamp(1rem, 3vw, 2rem); background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; }
+    .feedback-frame { display: block; width: 100%; min-height: 950px; border: 0; background: transparent; }
+    .feedback-fallback { color: var(--text-muted); margin-top: 1.2rem; text-align: center; }
+    .feedback-fallback a { color: var(--accent-gold); text-decoration: underline; }
+    @media(max-width:600px) { .feedback-panel { padding: 0.65rem; } .feedback-frame { min-height: 1080px; } }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Harmony's Liquor Box Logo" class="nav-logo">
+        <span class="logo-text">HARMONY'S <span>LIQUOR BOX</span></span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="bourbon-room.html">Bourbon Room</a>
+        <a href="about.html">About</a>
+        <a href="feedback.html" class="active" aria-current="page">Feedback</a>
+        <a href="index.html#hours">Hours &amp; Location</a>
+        <a href="https://www.facebook.com/Harmonysliquorbox40" target="_blank" rel="noopener" class="btn-sm">Facebook</a>
+      </nav>
+    </div>
+  </header>
+  <section class="page-header">
+    <div class="container">
+      <h1>Help Us Improve Harmony's Liquor Box</h1>
+      <p>Got 30 seconds? We would love to hear how you found us and how we're doing.</p>
+    </div>
+  </section>
+  <main class="section">
+    <div class="container">
+      <p class="feedback-intro">Whether you're a regular or visiting us for the first time, your feedback helps our little neighborhood store get better. This short form is optional and does not ask for your name or contact information.</p>
+      <div class="feedback-panel">
+        <iframe class="feedback-frame"
+          data-tally-src="https://tally.so/embed/RWdYEJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+          loading="lazy"
+          title="Harmony's Liquor Box customer feedback form"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="feedback-fallback">Having trouble viewing the form? <a href="https://tally.so/r/RWdYEJ" target="_blank" rel="noopener noreferrer">Open the feedback form directly</a>.</p>
+      </div>
+      <p class="feedback-intro" style="margin-top:1.5rem">For adults 21 and older. No purchase required. Please do not include sensitive personal information in your comments.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2026 Harmony's Liquor Box. All rights reserved. Please drink responsibly. Must be 21+.</p>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      var d = document, w = 'https://tally.so/widgets/embed.js';
+      if (typeof Tally !== 'undefined') { Tally.loadEmbeds(); return; }
+      if (d.querySelector('script[src="' + w + '"]')) return;
+      var s = d.createElement('script'); s.src = w; s.onload = function(){ if (typeof Tally !== 'undefined') Tally.loadEmbeds(); }; d.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>
